@@ -63,11 +63,11 @@ An automation project exploring job-search and application workflows.
 </td>
 <td valign="top">
 
-### 🌐 Personal Portfolio
+### 📊 Data Decoded Case Study
 
-A showcase of my projects, technical skills and professional background.
+An interactive e-commerce analytics case study connecting Excel, SQL and Power BI with business decisions.
 
-[**Visit portfolio →**](https://rohitkr2002.github.io/My-profolio/)
+[**Read the case study →**](https://www.linkedin.com/pulse/from-excel-sql-power-bi-think-like-data-analyst-rohit-kumar-singh--kjkuf/)
 
 </td>
 </tr>
